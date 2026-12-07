@@ -1,0 +1,8 @@
+{
+  "name": "motoolam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MotoOlam — mototsikl, skuter va samokatlar internet-do'koni",
+  "engines": { "node": ">=18" },
+  "scripts": { "dev": "vercel dev" }
+}

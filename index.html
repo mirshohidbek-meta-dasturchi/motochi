@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MotoOlam — Mototsikl, skuter va samokatlar</title>
+<meta name="description" content="MotoOlam: mototsikllar, skuterlar va samokatlar internet-do'koni">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1020'/%3E%3Cpath d='M7 22l5-12 4 7 4-7 5 12' stroke='%23ff5a1f' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@500;700&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" data-nav="home" aria-label="MotoOlam"><span class="logo-mark" data-icon="logo"></span>MotoOlam</a>
+    <nav class="menu" id="menu" aria-label="Menu">
+      <a href="#top" data-nav="home" data-i18n="nav.home"></a>
+      <a href="#catalog" data-nav="moto" data-i18n="nav.moto"></a>
+      <a href="#catalog" data-nav="scooter" data-i18n="nav.scooter"></a>
+      <a href="#catalog" data-nav="kick" data-i18n="nav.kick"></a>
+      <a href="#about" data-nav="about" data-i18n="nav.about"></a>
+      <a href="#contact" data-nav="contact" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="tools">
+      <button class="ib" id="btnSearch" data-aria="ui.search" data-icon="search"></button>
+      <button class="ib" id="btnCart" data-aria="ui.cart"><span data-icon="cart"></span><b class="badge" id="cartCount">0</b></button>
+      <button class="btn btn-sm" id="btnReg"><span data-icon="user"></span><span id="regLabel" data-i18n="ui.register"></span></button>
+      <label class="sel"><span class="sr" data-i18n="ui.lang"></span>
+        <select id="lang"><option value="uz">O‘zbekcha</option><option value="uzc">Ўзбекча</option><option value="en">English</option><option value="tr">Türkçe</option><option value="ru">Русский</option></select></label>
+      <button class="ib" id="btnTheme" data-aria="ui.theme"></button>
+      <button class="ib burger" id="btnBurger" data-aria="ui.menu" data-icon="menu"></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="pill" data-i18n="hero.badge"></p>
+      <h1 data-i18n="hero.title"></h1>
+      <p class="lead" data-i18n="hero.text"></p>
+      <div class="row"><a class="btn" href="#catalog" data-nav="moto" data-i18n="hero.cta1"></a><a class="btn btn-ghost" href="#contact" data-nav="contact" data-i18n="hero.cta2"></a></div>
+    </div>
+    <div class="hero-img"><img src="assets/images/photo_44.jpg" alt="Sport motorcycle" width="640" height="427" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="sec wrap"><h2 data-i18n="sec.cats"></h2><div class="cats" id="cats"></div></section>
+<section class="sec wrap"><h2 data-i18n="sec.popular"></h2><div class="grid" id="gPopular"></div></section>
+<section class="sec wrap"><h2 data-i18n="sec.new"></h2><div class="grid" id="gNew"></div></section>
+<section class="sec wrap"><h2 data-i18n="sec.best"></h2><div class="grid" id="gBest"></div></section>
+
+<section class="sec wrap" id="catalog">
+  <h2 data-i18n="sec.catalog"></h2>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="chips" id="chips"></div>
+  <div class="bar">
+    <label class="field grow"><span class="sr" data-i18n="ui.search"></span><input type="search" id="q" data-ph="f.ph" autocomplete="off"></label>
+    <label class="field"><span class="sr" data-i18n="f.sort"></span><select id="sort"><option value="def" data-i18n="f.def"></option><option value="asc" data-i18n="f.asc"></option><option value="desc" data-i18n="f.desc"></option><option value="rating" data-i18n="f.rating"></option></select></label>
+  </div>
+  <p class="muted" id="found" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="sec wrap"><h2 data-i18n="sec.adv"></h2><div class="adv" id="adv"></div></section>
+
+<section class="sec wrap about" id="about"><div><h2 data-i18n="sec.about"></h2><p class="lead" data-i18n="about.text"></p></div><img src="assets/images/photo_61.jpg" alt="MotoOlam" loading="lazy" width="520" height="300"></section>
+
+<section class="sec wrap contact" id="contact"><div><h2 data-i18n="sec.contact"></h2><p class="lead" data-i18n="contact.text"></p></div>
+  <div class="row"><a class="btn" href="tel:+998000000000"><span data-icon="phone"></span><span data-i18n="contact.call"></span></a><a class="btn btn-ghost" href="https://t.me/motoolam" target="_blank" rel="noopener"><span data-icon="telegram"></span><span data-i18n="contact.tg"></span></a></div></section>
+</main>
+
+<footer class="foot"><div class="wrap foot-in">
+  <div><a class="logo" href="#top" data-nav="home"><span class="logo-mark" data-icon="logo"></span>MotoOlam</a><p class="muted" data-i18n="ft.tag"></p></div>
+  <div><h3 data-i18n="ft.links"></h3><a href="#catalog" data-nav="moto" data-i18n="nav.moto"></a><a href="#catalog" data-nav="scooter" data-i18n="nav.scooter"></a><a href="#catalog" data-nav="kick" data-i18n="nav.kick"></a></div>
+  <div><h3 data-i18n="ft.contacts"></h3><a href="tel:+998000000000"><span data-icon="phone"></span>+998 XX XXX XX XX</a><a href="https://t.me/motoolam" target="_blank" rel="noopener"><span data-icon="telegram"></span>Telegram</a><a href="https://instagram.com/motoolam" target="_blank" rel="noopener"><span data-icon="instagram"></span>Instagram</a></div>
+  <div><h3 data-i18n="nav.contact"></h3><p><span data-icon="pin"></span><span data-i18n="ft.addr"></span></p><p><span data-icon="clock"></span><span data-i18n="ft.hours"></span></p></div>
+</div><div class="wrap copy"><span data-i18n="ft.rights"></span><span data-i18n="ft.price"></span></div></footer>
+
+<!-- MODALLAR -->
+<div class="ov" id="mProduct" role="dialog" aria-modal="true"><div class="modal wide"><button class="x" data-close data-aria="ui.close" data-icon="close"></button><div id="pBody"></div></div></div>
+
+<div class="ov side" id="mCart" role="dialog" aria-modal="true"><div class="modal drawer"><button class="x" data-close data-aria="ui.close" data-icon="close"></button>
+  <h2 data-i18n="cart.title"></h2><div id="cartList" class="cart-list"></div>
+  <div class="cart-foot"><div class="total"><span data-i18n="cart.total"></span><b id="cartTotal"></b></div><button class="btn full" id="btnCheckout" data-i18n="cart.checkout"></button></div></div></div>
+
+<div class="ov" id="mOrder" role="dialog" aria-modal="true"><div class="modal"><button class="x" data-close data-aria="ui.close" data-icon="close"></button>
+  <h2 data-i18n="o.title"></h2>
+  <form id="fOrder" novalidate>
+    <label class="fld"><span data-i18n="o.name"></span><input name="name" autocomplete="name" maxlength="80"><em></em></label>
+    <label class="fld"><span data-i18n="o.phone"></span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67"><em></em></label>
+    <label class="fld"><span data-i18n="o.addr"></span><input name="address" autocomplete="street-address" maxlength="200"><em></em></label>
+    <label class="fld"><span data-i18n="o.prod"></span><textarea id="oProd" rows="3" readonly></textarea></label>
+    <label class="fld"><span data-i18n="o.qty"></span><input id="oQty" readonly></label>
+    <label class="fld"><span data-i18n="o.pay"></span><select name="payment"><option value="cash" data-i18n="o.cash"></option><option value="card" data-i18n="o.card"></option><option value="transfer" data-i18n="o.transfer"></option></select></label>
+    <label class="fld"><span data-i18n="o.note"></span><textarea name="note" rows="2" maxlength="500"></textarea></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="total"><span data-i18n="cart.total"></span><b id="oTotal"></b></p>
+    <p class="err" id="oErr" role="alert"></p>
+    <button class="btn full" id="oSend" type="submit" data-i18n="o.send"></button>
+  </form></div></div>
+
+<div class="ov" id="mDone" role="dialog" aria-modal="true"><div class="modal center"><div class="okmark" data-icon="check"></div><h2 data-i18n="ok.title"></h2><p class="lead" data-i18n="ok.text"></p><button class="btn" data-close data-i18n="ui.close"></button></div></div>
+
+<div class="ov" id="mReg" role="dialog" aria-modal="true"><div class="modal"><button class="x" data-close data-aria="ui.close" data-icon="close"></button>
+  <h2 data-i18n="r.title"></h2>
+  <form id="fReg" novalidate>
+    <div class="two"><label class="fld"><span data-i18n="r.first"></span><input name="first" autocomplete="given-name"><em></em></label><label class="fld"><span data-i18n="r.last"></span><input name="last" autocomplete="family-name"><em></em></label></div>
+    <label class="fld"><span data-i18n="r.contact"></span><input name="contact" autocomplete="username"><em></em></label>
+    <label class="fld"><span data-i18n="r.pass"></span><input name="pass" type="password" autocomplete="new-password"><em></em></label>
+    <label class="fld"><span data-i18n="r.pass2"></span><input name="pass2" type="password" autocomplete="new-password"><em></em></label>
+    <p class="muted small" data-i18n="r.note"></p>
+    <button class="btn full" type="submit" data-i18n="ui.register"></button>
+  </form></div></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="products.js"></script>
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

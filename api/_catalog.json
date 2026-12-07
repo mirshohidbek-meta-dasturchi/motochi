@@ -1,0 +1,302 @@
+{
+ "1": {
+  "name": "Mini K1",
+  "price": 3100000
+ },
+ "2": {
+  "name": "Mini K2",
+  "price": 1850000
+ },
+ "3": {
+  "name": "Volt K1",
+  "price": 5800000
+ },
+ "4": {
+  "name": "Volt K2",
+  "price": 7700000
+ },
+ "5": {
+  "name": "Titan K1",
+  "price": 12200000
+ },
+ "6": {
+  "name": "Volt K3",
+  "price": 8100000
+ },
+ "7": {
+  "name": "Glide K1",
+  "price": 2100000
+ },
+ "8": {
+  "name": "Titan K2",
+  "price": 13500000
+ },
+ "9": {
+  "name": "Volt K4",
+  "price": 7500000
+ },
+ "10": {
+  "name": "Mini K3",
+  "price": 3950000
+ },
+ "11": {
+  "name": "Volt K5",
+  "price": 7600000
+ },
+ "12": {
+  "name": "Volt K6",
+  "price": 7800000
+ },
+ "13": {
+  "name": "Titan K3",
+  "price": 13000000
+ },
+ "14": {
+  "name": "Volt K7",
+  "price": 7800000
+ },
+ "15": {
+  "name": "Titan K4",
+  "price": 8700000
+ },
+ "16": {
+  "name": "Glide K2",
+  "price": 5400000
+ },
+ "17": {
+  "name": "Glide K3",
+  "price": 4650000
+ },
+ "18": {
+  "name": "Ampere E1",
+  "price": 20700000
+ },
+ "19": {
+  "name": "Ampere E2",
+  "price": 21600000
+ },
+ "20": {
+  "name": "Breeze G1",
+  "price": 12500000
+ },
+ "21": {
+  "name": "Maxi L1",
+  "price": 52900000
+ },
+ "22": {
+  "name": "Maxi L2",
+  "price": 27700000
+ },
+ "23": {
+  "name": "Ampere E3",
+  "price": 17500000
+ },
+ "24": {
+  "name": "Ampere E4",
+  "price": 12000000
+ },
+ "25": {
+  "name": "Breeze G2",
+  "price": 12300000
+ },
+ "26": {
+  "name": "Maxi L3",
+  "price": 51100000
+ },
+ "27": {
+  "name": "Storm S1",
+  "price": 36200000
+ },
+ "28": {
+  "name": "Urban S1",
+  "price": 11500000
+ },
+ "29": {
+  "name": "Ampere E5",
+  "price": 12700000
+ },
+ "30": {
+  "name": "Urban S2",
+  "price": 15300000
+ },
+ "31": {
+  "name": "Ampere E6",
+  "price": 14400000
+ },
+ "32": {
+  "name": "Breeze G3",
+  "price": 11800000
+ },
+ "33": {
+  "name": "Ampere E7",
+  "price": 21800000
+ },
+ "34": {
+  "name": "Rogue N1",
+  "price": 124000000
+ },
+ "35": {
+  "name": "Falcon R1",
+  "price": 323800000
+ },
+ "36": {
+  "name": "Thunder V1",
+  "price": 132100000
+ },
+ "37": {
+  "name": "Falcon R2",
+  "price": 467300000
+ },
+ "38": {
+  "name": "Rogue N2",
+  "price": 144200000
+ },
+ "39": {
+  "name": "Rogue N3",
+  "price": 185300000
+ },
+ "40": {
+  "name": "Thunder V2",
+  "price": 320600000
+ },
+ "41": {
+  "name": "Rogue N4",
+  "price": 212000000
+ },
+ "42": {
+  "name": "Falcon R3",
+  "price": 269600000
+ },
+ "43": {
+  "name": "Falcon R4",
+  "price": 210200000
+ },
+ "44": {
+  "name": "Falcon R5",
+  "price": 374100000
+ },
+ "45": {
+  "name": "Rogue N5",
+  "price": 113300000
+ },
+ "46": {
+  "name": "Falcon R6",
+  "price": 518600000
+ },
+ "47": {
+  "name": "Atlas T1",
+  "price": 330100000
+ },
+ "48": {
+  "name": "Atlas T2",
+  "price": 424400000
+ },
+ "49": {
+  "name": "Heritage C1",
+  "price": 174600000
+ },
+ "50": {
+  "name": "Heritage C2",
+  "price": 60100000
+ },
+ "51": {
+  "name": "Falcon R7",
+  "price": 414200000
+ },
+ "52": {
+  "name": "Ridge X1",
+  "price": 140400000
+ },
+ "53": {
+  "name": "Heritage C3",
+  "price": 159200000
+ },
+ "54": {
+  "name": "Rogue N6",
+  "price": 89400000
+ },
+ "55": {
+  "name": "Rogue N7",
+  "price": 110900000
+ },
+ "56": {
+  "name": "Thunder V3",
+  "price": 335900000
+ },
+ "57": {
+  "name": "Thunder V4",
+  "price": 189200000
+ },
+ "58": {
+  "name": "Heritage C4",
+  "price": 172700000
+ },
+ "59": {
+  "name": "Ridge X2",
+  "price": 205200000
+ },
+ "60": {
+  "name": "Heritage C5",
+  "price": 138300000
+ },
+ "61": {
+  "name": "Falcon R8",
+  "price": 268700000
+ },
+ "62": {
+  "name": "Falcon R9",
+  "price": 312800000
+ },
+ "63": {
+  "name": "Rogue N8",
+  "price": 174800000
+ },
+ "64": {
+  "name": "Thunder V5",
+  "price": 125800000
+ },
+ "65": {
+  "name": "Heritage C6",
+  "price": 103700000
+ },
+ "66": {
+  "name": "Heritage C7",
+  "price": 156700000
+ },
+ "67": {
+  "name": "Ridge X3",
+  "price": 175600000
+ },
+ "68": {
+  "name": "Atlas T3",
+  "price": 395500000
+ },
+ "69": {
+  "name": "Rogue N9",
+  "price": 91200000
+ },
+ "70": {
+  "name": "Falcon R10",
+  "price": 343400000
+ },
+ "71": {
+  "name": "Heritage C8",
+  "price": 80100000
+ },
+ "72": {
+  "name": "Falcon R11",
+  "price": 505900000
+ },
+ "73": {
+  "name": "Falcon R12",
+  "price": 370000000
+ },
+ "74": {
+  "name": "Ridge X4",
+  "price": 116600000
+ },
+ "75": {
+  "name": "Falcon R13",
+  "price": 384300000
+ }
+}
